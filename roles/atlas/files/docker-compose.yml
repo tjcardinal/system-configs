@@ -170,7 +170,7 @@ services:
 
   miniflux-db:
     container_name: miniflux-db
-    image: postgres:latest
+    image: postgres:18
     restart: unless-stopped
     environment:
       - POSTGRES_USER=miniflux
