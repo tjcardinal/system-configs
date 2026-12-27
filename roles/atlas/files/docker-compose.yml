@@ -141,6 +141,7 @@ services:
       - MUSIC_DIR=/music
       - DB_PATH=/data/music_grabber.db
       - ENABLE_MUSICBRAINZ=true
+    user: 1000:1000
 
   #
   # RSS
